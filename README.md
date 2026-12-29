@@ -13,8 +13,9 @@
 ![Actuation](https://img.shields.io/badge/Actuation-4_Micro_Servos-A8105F?style=for-the-badge)
 ![Display](https://img.shields.io/badge/Display-128x64_OLED-2B0519?style=for-the-badge)
 ![Frame](https://img.shields.io/badge/Frame-LEGO_Technic-F5C400?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In_Progress-D4187A?style=for-the-badge)
 
-**[Overview](#overview)** · **[Demonstration](#demonstration)** · **[What Went Wrong](#what-went-wrong-and-how-i-fixed-it)** · **[Walking Gait](#walking-gait)** · **[Wiring](#wiring)** · **[Setup](#installation-and-setup)** · **[Known Limitations](#known-limitations)**
+**[Overview](#overview)** · **[Demonstration](#demonstration)** · **[What Went Wrong](#what-went-wrong-and-how-i-fixed-it)** · **[Walking Gait](#walking-gait)** · **[Wiring](#wiring)** · **[Setup](#installation-and-setup)** · **[Known Limitations](#known-limitations)** · **[Contributing](#contributing)**
 
 </div>
 
@@ -23,6 +24,8 @@
 ## Overview
 
 > A small four-legged robot built from LEGO Technic, four micro servos and a Raspberry Pi Pico, with an OLED screen for a face. Each leg has a single servo, so it can swing its legs but can't lift its feet. Getting it to walk took a day of falling over, slipping and going the wrong way, and this README shows each of those failures and what fixed it.
+
+**This project is in progress.** I'll keep adding new versions and more capabilities. If you find a fault, please [open a pull request](#contributing).
 
 <table>
 <tr>
@@ -245,9 +248,17 @@ faces.run()              # loop through all of them
 
 ## Future Improvements
 
+Planned for the next versions:
+
 - Rubber on the feet for more grip
 - Separate power for the Pico, and walking as soon as it's switched on
 - A second servo per leg, so it can lift its feet
+
+---
+
+## Contributing
+
+Found a fault in the code, the wiring or this README? Please open a [pull request](https://github.com/AdyaaKhera/robot-dog/pulls) with the fix and a short note on what was wrong.
 
 ---
 
