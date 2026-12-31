@@ -56,11 +56,11 @@ def step(left=1, right=1, slow=1):
         for k in range(-10, 11):
             leg(i, size[i] * k / 10)
             sleep_ms(8 * slow)
-        sleep_ms(60 * slow)
+        sleep_ms(30 * slow)
     for k in range(SWING - 1, -SWING - 1, -1):  # push back together
         for i in order:
             leg(i, size[i] * k / SWING)
-        sleep_ms(35 * slow)
+        sleep_ms(20 * slow)
 
 
 def go(steps=4, left=1, right=1, slow=1):
