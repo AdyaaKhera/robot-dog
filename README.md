@@ -48,7 +48,7 @@
  
 <img src="media/08-walking.webp" width="720" alt="The robot dog walking toward the camera"/>
  
-*The final walk, at 2x speed. All four legs take equal steps, and it goes toward its face.*
+*The first walk.*
  
 </div>
  
